@@ -16,8 +16,6 @@ The subdomain needs to be different from the subdomain your Helpy site is hosted
 
 >3. Test the records for your domain using the Test button. We’ll check the MX records for the domain to be sure they’re configured properly.
 
-
-
 **4. Configure Mandrill** Configure Mandrill to process email:
 
 >Go to Inbound in your Mandrill account.
