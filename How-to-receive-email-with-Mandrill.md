@@ -37,4 +37,6 @@ In Mandrill, go to the Inbound page in your Mandrill account, click Routes for t
 
 If you log into your new Helpy site and go to the admin panel, you should see two new help tickets have arrived from Mandrill.
 
+**Need more help?**
+
 You can learn more about setting up Mandrill at the following URL: [https://mandrill.zendesk.com/hc/en-us/articles/205583197-Inbound-Email-Processing-Overview](https://mandrill.zendesk.com/hc/en-us/articles/205583197-Inbound-Email-Processing-Overview)  Parts of this documentation were summarized from the Mandrill help site.
