@@ -20,6 +20,6 @@ Once you have the translation file written, add it to a Gist and submit a ticket
 
 ## Using Helpy internationally
 
-To force Helpy to run in your locale, you will need to make sure you edit the `config/environments/production.rb` file and add/change the default i18n config your preferred locale code:
+To force Helpy to run in your locale, you will need to make sure you edit the `config/environments/production.rb` file and add/change the default i18n config to your preferred locale code:
 
 `config.i18n.default_locale = :en`
