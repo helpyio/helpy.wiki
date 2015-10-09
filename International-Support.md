@@ -16,7 +16,7 @@ Coming soon:
 
 You should start by looking at the `en.yml` file and getting an understanding for the different keys and translatable elements.  Next create a copy of this file for your new locale, and replace all of the English values with your own language.  For example, if you wanted to create a spanish locale, you would name the file `es.yml`.  Also make sure the top key matches the file name.
 
-Once you have the translation file written, add it is a Gist and submit a ticket.
+Once you have the translation file written, add it to a Gist and submit a ticket requesting inclusion.
 
 ## Using Helpy internationally
 
