@@ -12,4 +12,4 @@ Helpy is written in Ruby on Rails, and features email integration for support ti
 
 ## Using Helpy
 * [Adding Support agents](https://github.com/scott/helpy/wiki/How-to-add-additional-agents)
-* [International](International Support)
+* [International Support](International Support)
