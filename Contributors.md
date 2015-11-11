@@ -1,3 +1,1 @@
-The following people have contributed to Helpy:
-
-* Kristjan Kirpu (Estonian locale, tips on Ubuntu installation)
+This page has moved to: [http://support.helpy.io/knowledgebase/13-About-Helpy/docs/6-Contributors-to-Helpy](http://support.helpy.io/knowledgebase/13-About-Helpy/docs/6-Contributors-to-Helpy)
