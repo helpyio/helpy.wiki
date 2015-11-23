@@ -7,4 +7,5 @@ Wait for the updates to arrive.  Resolve any conflicts (may happen if you have c
 
     bundle install
     RAILS_ENV=production rake assets:precompile
+    RAILS_ENV=production rake db:migrate
     service nginx reload && service unicorn restart
