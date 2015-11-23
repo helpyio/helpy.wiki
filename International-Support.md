@@ -7,6 +7,9 @@ Current i18n support includes:
 * English
 * French
 * Estonian
+* Chinese
+* Japanese
+* Catalan
 
 Coming soon:
 
