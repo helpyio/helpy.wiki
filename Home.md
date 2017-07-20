@@ -5,7 +5,6 @@ Helpy is a mobile first, modern helpdesk alternative.  Helpy is written in Ruby 
 ## Getting Started
 
 * [Installation](https://github.com/scott/helpy/wiki/Installing-Helpy)
-* [Configure Settings.yml](https://github.com/scott/helpy/wiki/Settings.yml-Reference)
 * [Set up Mandrill to receive email](https://github.com/scott/helpy/wiki/How-to-receive-email-with-Mandrill)
 
 ## Using Helpy
