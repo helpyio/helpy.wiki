@@ -1,3 +1,19 @@
-Helpy is designed for modern cloud servers. Follow the tutorials below to learn how to install your copy of Helpy and get up and running in minutes:
+## Getting Started:
 
-**[Digital Ocean](https://www.digitalocean.com/?refcode=1368cfa70df6)** Digital Ocean offers powerful SSD cloud hosting plans, which are very affordable.  Follow these step by step instructions for installation on the Digital Ocean cloud.
+Helpy is designed for the modern cloud, and you should be able to be up and running within minutes by following these steps.  There are a few recommended cloud hosting providers, but Helpy will run on almost any host, provided you have met the basic requirements:
+
+* You have installed Ruby and Rails, Git, Postgres
+* You will need an application server like Unicorn, Puma or Passenger.  I recommend Nginx as well.
+* There are now tutorials for CentOS 6.x and Ubuntu 14.04 for setting up from scratch.
+* As of Helpy 1.0, ImageMagick is now required
+* The fact is that Helpy will probably run fine on other configurations too, but until there are confirmed and tested tutorials, you should stick with the above stack.  
+
+**Install Helpy on your Local System**
+
+Although not required, installing locally is highly recommended and will make it easier for you to customize things like settings, colors and logos to match your site identity.  To begin, clone Helpy from the official repo to your local system:
+
+`git clone https://github.com/helpyio/helpy.git`
+
+**Install on Digital Ocean:**
+
+Digital Ocean is our recommended hosting provider as they offer inexpensive VPS systems and you can be up in minutes. See Digital Ocean: Installing Helpy On Digital Ocean
