@@ -1,5 +1,3 @@
-# How to contribute a locale
-
 Thank you for helping us translate Helpy!  Without your support, it would be impossible to build an amazing global support system.  Follow the guidelines here to complete your translations.
 
 ### Adding a Brand New locale
