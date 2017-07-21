@@ -1,4 +1,4 @@
-Installing Helpy on Ubuntu with Passenger on the webserver is the easiest way to configure and install Helpy from scratch on a new VPS.  This is the recommended approach of users of Digital Ocean.
+Installing Helpy on Ubuntu with Passenger on the webserver is the easiest way to configure and install Helpy from scratch on a new VPS.  This is the recommended approach if you want to build up a server from scratch.
 
 **Step 1: Add a Rails User**
 
@@ -45,9 +45,11 @@ psql
 
 Now, switch to our new rails user for the rest of the install:
 
-`su rails`
+```
+su rails
+```
 
-**Step 5: Install RVM, Ruby and Rails **
+**Step 5: Install RVM, Ruby and Rails**
 
 ```
 gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
@@ -76,6 +78,7 @@ git clone https://github.com/helpyio/helpy.git
 cd helpy
 ```
 and install dependencies
+
 ```
 bundle install
 ```
@@ -94,6 +97,7 @@ touch /home/rails/helpy/log/production.log
 chmod 0664 /home/rails/helpy/log/production.log
 ```
 Unpack the Helpy assets and setup your database:
+
 ```
 RAILS_ENV=production rake assets:precompile
 RAILS_ENV=production rake db:setup
