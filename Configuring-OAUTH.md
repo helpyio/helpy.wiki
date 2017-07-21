@@ -22,7 +22,6 @@ In this example, I have decided to allow logins through Github.  I uncommented t
 
 To get the ID and Secret referenced above, you will need to sign up with each unique provider and provide some basic information about your app.  Each provider varies slightly. As an example, we will take a look at Github:
 
-
 The most important thing to complete here is the "Authorization callback URL".  This is where the user will be redirected to after they have been successfully authorized.  Go ahead and enter the main URL for your support site.
 ```
 http://support.yourdomain.com/
