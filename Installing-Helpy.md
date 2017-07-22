@@ -17,3 +17,5 @@ Although not required, installing locally is highly recommended and will make it
 **Install on Digital Ocean:**
 
 Digital Ocean is our recommended hosting provider as they offer inexpensive VPS systems and you can be up in minutes. See Digital Ocean: Installing Helpy On Digital Ocean
+
+_NOTE_: The default Helpy email address is `admin@test.com` and the default password is `12345678`
