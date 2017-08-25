@@ -28,6 +28,6 @@ docker-compose up -d.
 
 2. Run `docker-compose pull && docker-compose up -d`
 
-3. Enjoy the latest version of Helpy
+3. You're done! Enjoy the latest version of Helpy 😄 
 
 NOTE:&nbsp;The services can take a few minutes to start depending on the server you run it on, so be patient.
