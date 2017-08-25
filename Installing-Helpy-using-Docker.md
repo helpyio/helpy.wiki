@@ -23,5 +23,11 @@ To start the services, run
 ```
 docker-compose up -d.
 ```
+**Updating:**
+1. cd into your Helpy directory
+
+2. Run `docker-compose pull && docker-compose up -d`
+
+3. Enjoy the latest version of Helpy
 
 NOTE:&nbsp;The services can take a few minutes to start depending on the server you run it on, so be patient.
