@@ -43,6 +43,8 @@ From the Inbound parse page, choose “Add Host & URL”.  For hostname, enter n
 HOSTNAME: inbox.yourdomain.com
 URL: http://yourdomain.helpy.io/email_processor or whatever domain your support site will be hosted on.
 ```
+Sendgrid will require your subdomain to be whitelisted. Follow their instructions to create the additional DNS CNAME records with the specific values they provide. Once those records exist, you will be able to have Sendgrid validate them.
+
 The spam check is optional but probably a good idea.  Leave “Send Raw” blank. Finally click save.  Unfortunately, Sendgrid does not give an easy way to send a test message so you will not have to wait until all the DNS changes you made above take effect before you can test it out.
 
 **4. Log into Helpy and setup Inbound mail using Sendgrid as the provider**
