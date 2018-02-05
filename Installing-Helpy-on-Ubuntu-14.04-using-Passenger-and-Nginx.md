@@ -65,7 +65,7 @@ rvm requirements
 
 rvm gemset create helpy
 rvm 2.3.3@helpy
-gem install rails --no-ri --no-rdoc -v 4.2.8
+gem install rails --no-ri --no-rdoc -v 4.2.10
 gem install bundler
 ```
 
