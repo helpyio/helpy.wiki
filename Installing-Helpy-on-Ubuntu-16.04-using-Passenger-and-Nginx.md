@@ -123,7 +123,7 @@ Congrats! you should now be able to start web brick, and test your Helpy in the 
 
 `rails s -e production -b your.ip.add.ress:3000`
 
-Step 7: Add a swap file and some handy utility scripts
+**Step 7: Add a swap file and some handy utility scripts**
 
 Add a swap file for passenger:
 
@@ -147,48 +147,20 @@ sudo chmod +x /etc/init.d/nginx
 sudo /usr/sbin/update-rc.d -f nginx defaults
 ```
 
-Finally, update your Nginx configuration to point to the Helpy installation:
+Finally, update your Nginx configuration to enable Passenger and point to your installation:
 
 `sudo nano /etc/nginx/nginx.conf`
 
-Replace the contents with the following file, or create your own config:
+scroll down to the section `Phusion Passenger Config` and uncomment the following line:
 
 ```
-#user  root;
-worker_processes  1;
+include /etc/nginx/passenger.conf;
+```
 
-#error_log  logs/error.log;
-#error_log  logs/error.log  notice;
-#error_log  logs/error.log  info;
-
-#pid        logs/nginx.pid;
+Next you will need to add a simple virtual host for your new install.  Type `sudo nano /etc/nginx/sites-available/default` and replace with something like:
 
 
-events {
-    worker_connections  1024;
-}
-
-
-http {
-    passenger_root /home/rails/.rvm/gems/ruby-2.2.1/gems/passenger-5.0.26;
-    passenger_ruby /home/rails/.rvm/gems/ruby-2.2.1/wrappers/ruby;
-
-    include       mime.types;
-    default_type  application/octet-stream;
-
-    log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
-                      '$status $body_bytes_sent "$http_referer" '
-                      '"$http_user_agent" "$http_x_forwarded_for"';
-
-    access_log  logs/access.log  main;
-
-    sendfile        on;
-    #tcp_nopush     on;
-
-    #keepalive_timeout  0;
-    keepalive_timeout  65;
-
-    #gzip  on;
+```
 
     server {
 	listen       80;
@@ -214,7 +186,6 @@ http {
  	}
     }
 
-}
 ```
 
 Now start up passenger/nginx and your site should be live!
