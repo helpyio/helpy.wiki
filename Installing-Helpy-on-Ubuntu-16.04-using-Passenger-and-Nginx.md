@@ -121,7 +121,7 @@ RAILS_ENV=production rake db:setup
 ```
 Congrats! you should now be able to start web brick, and test your Helpy in the browser: 
 
-`rails s -e production -b your.ip.add.ress:3000`
+`rails s -e production -b your.ip.add.ress -p 3000`
 
 **Step 7: Add a swap file and some handy utility scripts**
 
