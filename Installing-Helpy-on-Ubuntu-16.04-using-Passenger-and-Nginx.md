@@ -79,7 +79,7 @@ Install Ruby and create a gemset for Helpy:
 ```
 rvm install 2.3.3
 rvm requirements
-
+rvm alias create default ruby-2.3.3
 rvm gemset create helpy
 rvm 2.3.3@helpy
 gem install rails --no-ri --no-rdoc -v 4.2.10
