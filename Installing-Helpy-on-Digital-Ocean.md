@@ -1,6 +1,7 @@
 [Digital Ocean](https://www.digitalocean.com/?refcode=1368cfa70df6) is a premium cloud hosting provider, and is highly recommended for your Helpy site.  These instructions use the Ruby on Rails one click app available from [Digital Ocean](https://www.digitalocean.com/?refcode=1368cfa70df6):
 
 #####1. Sign up for an account at [Digital Ocean](https://www.digitalocean.com/?refcode=1368cfa70df6)
+
 #####2. Log in, and create a 2GB Ruby on Rails Droplet (server) for your Helpy instance. 
 This creates a fully configured server, that needs just a little bit of configuration to get Helpy running.  SSH into your new droplet.
 
