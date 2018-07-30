@@ -19,3 +19,7 @@ Although not required, installing locally is highly recommended and will make it
 Digital Ocean is our recommended hosting provider as they offer inexpensive VPS systems and you can be up in minutes. See Digital Ocean: Installing Helpy On Digital Ocean
 
 _NOTE_: The default Helpy email address is `admin@test.com` and the default password is `12345678`
+
+**Running on another port in development**
+
+If you want to run local development on a port other than 80, for example port 3000, you need to edit the port in Caddyfile AND also add "3000":"3000" to the services: ports: section of docker-compose.yml
