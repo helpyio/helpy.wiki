@@ -46,6 +46,8 @@ Because Helpy is constantly adding new features, it is common for the `.yml` fil
 
 3. Submit your translation: How you submit your new translations depends on whether you forked the project or not.  If you forked, go ahead and commit your changes, push to GitHub and create a pull request.  The other option is to use http://gist.github.com and cut and paste your file into a gist and then submit it (create a ticket, email, twitter etc.)
 
+> Extra tip: With this command line spell you can get a list of translation identifiers that exists in the file for English, but are missing from your own language: `cat fi.yml en.yml | cut -d : -f 1 | sort | uniq -u` (replace fi.yml with your language). Before using this tip however, translate all commented-out strings first as they are already marked for translation to you.
+
 ### A note about getting your new translation file to work
 
 Helpy integrates with Rails I18n so that administrators can select locales from a web based form.  As a translator it is not entirely intuitive how to get your locale file to work.  To start with, add the locale to production.rb or development.rb on the following line:
