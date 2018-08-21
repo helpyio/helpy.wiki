@@ -21,7 +21,7 @@ NOTE: You can edit `docker/run.sh` and set `DO_NOT_PREPARE` to `true` which will
 3. Start the services
 To start the services, run 
 ```
-docker-compose up -d.
+docker-compose up -d
 ```
 **Updating:**
 1. cd into your Helpy directory
