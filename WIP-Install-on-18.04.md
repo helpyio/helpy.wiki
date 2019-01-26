@@ -165,6 +165,7 @@ sudo /usr/sbin/update-rc.d -f nginx defaults
 Finally, update your Nginx configuration to enable Passenger and point to your installation:
 
 ``
+nano /etc/nginx/nginx.conf
 
 scroll down to the section `Phusion Passenger Config` and uncomment the following line:
 
