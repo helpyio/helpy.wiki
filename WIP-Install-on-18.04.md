@@ -43,7 +43,7 @@ systemctl reload sshd
 
 ```
 sudo apt-get update
-sudo apt-get install -y git-core imagemagick postgresql postgresql-contrib libpq-dev curl build-essential zlib1g-dev libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libcurl4-openssl-dev libxml2-dev libxslt1-dev software-properties-common nodejs
+sudo apt-get install -y git-core imagemagick postgresql postgresql-contrib libpq-dev curl build-essential zlib1g-dev libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libcurl4-openssl-dev libxml2-dev libxslt1-dev software-properties-common nodejs gnupg2
 sudo apt-get dist-upgrade
 ```
 
@@ -83,10 +83,11 @@ su deploy
 **Step 5: Install RVM, Ruby and Rails**
 
 ```
-gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-curl -sSL https://get.rvm.io | bash -s stable
-source /home/deploy/.rvm/scripts/rvm
+gpg2 --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+\curl -sSL https://get.rvm.io | bash -s stable
 ```
+To start using RVM you need to run 
+`source /home/deploy/.rvm/scripts/rvm` in all your open shell windows
 
 Install Ruby and create a gemset for Helpy:
 
