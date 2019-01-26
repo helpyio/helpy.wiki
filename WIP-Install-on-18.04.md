@@ -12,6 +12,8 @@ usermod -aG sudo deploy
 
 ```
 ufw allow OpenSSH
+ufw allow http
+ufw allow https
 ufw enable
 ufw status
 ```
