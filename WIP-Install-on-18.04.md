@@ -174,7 +174,6 @@ Now start up passenger/nginx and your site should be live!
 
 References 
 
-* https://gist.github.com/julionc/4006d5b2091496600fc2
-* https://www.digitalocean.com/community/tutorials/how-to-deploy-a-rails-app-with-passenger-and-nginx-on-ubuntu-14-04
-* http://askubuntu.com/questions/257108/trying-to-start-nginx-on-vps-i-get-nginx-unrecognized-service
-* https://www.phusionpassenger.com/library/install/nginx/install/oss/xenial/
+* https://www.phusionpassenger.com/library/install/nginx/install/oss/bionic/
+* https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/digital_ocean/nginx/oss/bionic/deploy_app.html#rails_test-drive
+* https://github.com/helpyio/helpy/wiki/Installing-Helpy-on-Ubuntu-16.04-using-Passenger-and-Nginx
