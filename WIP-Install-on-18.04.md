@@ -72,7 +72,7 @@ su - postgres
 createuser -s deploy
 createdb helpy_production
 psql
-\password <secure password>
+\password deploy
 \q
 ```
 
@@ -108,6 +108,7 @@ gem install bundler
 We will now clone Helpy and bundle install to set up the required gems.  In this example we are pulling Helpy directly from master.  In reality you probably will want to fork Helpy and then clone from your local fork and/or use capistrano to manage your deployment.
  
 ```
+cd ~
 git clone https://github.com/helpyio/helpy.git
 cd helpy
 ```
@@ -127,8 +128,8 @@ rake secret
 nano config/secrets.yml
 nano config/database.yml
 
-touch /home/rails/helpy/log/production.log
-chmod 0664 /home/rails/helpy/log/production.log
+touch /home/deploy/helpy/log/production.log
+chmod 0664 /home/deploy/helpy/log/production.log
 ```
 Unpack the Helpy assets and setup your database:
 
@@ -136,11 +137,8 @@ Unpack the Helpy assets and setup your database:
 RAILS_ENV=production rake assets:precompile
 RAILS_ENV=production rake db:setup
 ```
-Congrats! you should now be able to start web brick, and test your Helpy in the browser: 
 
-`rails s -e production -b your.ip.add.ress -p 3000`
-
-**Step 7: Add a swap file and some handy utility scripts**
+**Step 7: Configure Nginx**
 
 Add a swap file for passenger:
 
@@ -150,21 +148,6 @@ sudo mkswap /swap
 sudo swapon /swap
 ```
 
-Run the following commands to add some handy management commands to your server:
-
-```
-# Download nginx startup script
-wget -O init-deb.sh https://www.linode.com/docs/assets/660-init-deb.sh
-
-# Move the script to the init.d directory & make executable 
-sudo mv init-deb.sh /etc/init.d/nginx 
-sudo chmod +x /etc/init.d/nginx 
-
-# Add nginx to the system startup 
-sudo /usr/sbin/update-rc.d -f nginx defaults
-```
-**Step 8: Configure Nginx**
-
 Finally, update your Nginx configuration to point to your installation by adding a simple virtual host for your new install.  
 
 Note: This is an overly simplified barebones setup, and should be customized for production use.
@@ -172,30 +155,17 @@ Note: This is an overly simplified barebones setup, and should be customized for
 Type `sudo nano /etc/nginx/sites-available/default` and replace with something like:
 
 ```
-    server {
-	listen       80;
-        server_name  localhost;
+server {
+    listen 80;
+    server_name yourserver.com;
 
-        #charset koi8-r;
+    # Tell Nginx and Passenger where your app's 'public' directory is
+    root /home/deploy/helpy/public;
 
-        #access_log  logs/host.access.log  main;
-
-        root /home/rails/helpy/public;
-        passenger_enabled on;
-	rails_env production;
-
-        #error_page  404              /404.html;
-
-        # redirect server error pages to the static page /50x.html
-        #
-        #error_page   500 502 503 504  /50x.html;
-	
-	location ~ ^/(assets|images|javascripts|stylesheets|system)/ {
-    	  expires max;
-    	  add_header Cache-Control public;
- 	}
-    }
-
+    # Turn on Passenger
+    passenger_enabled on;
+    passenger_ruby /home/deploy/.rvm/gems/ruby-2.4.5@helpy/wrappers/ruby;
+}
 ```
 
 Now start up passenger/nginx and your site should be live!
