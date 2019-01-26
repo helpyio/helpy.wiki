@@ -69,10 +69,10 @@ sudo apt-get install -y libnginx-mod-http-passenger nginx-extras
 
 ```
 su - postgres 
-createuser -s rails
+createuser -s deploy
 createdb helpy_production
 psql
-\password rails
+\password <secure password>
 \q
 ```
 
