@@ -8,7 +8,7 @@ adduser deploy
 usermod -aG sudo deploy
 ```
 
-**Step 2: Allow SSH through firewall**
+**Step 2: Allow SSH, http(s) through firewall**
 
 ```
 ufw allow OpenSSH
