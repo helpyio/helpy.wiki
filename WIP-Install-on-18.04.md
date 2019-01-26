@@ -60,7 +60,7 @@ sudo sh -c 'echo deb https://oss-binaries.phusionpassenger.com/apt/passenger bio
 sudo apt-get update
 
 # Install Passenger + Nginx
-sudo apt-get install -y libnginx-mod-http-passenger
+sudo apt-get install -y libnginx-mod-http-passenger nginx-extras
 ```
 
 **Step 5: Configure Postgres**
@@ -161,23 +161,15 @@ sudo chmod +x /etc/init.d/nginx
 # Add nginx to the system startup 
 sudo /usr/sbin/update-rc.d -f nginx defaults
 ```
+**Step 8: Configure Nginx**
 
-Finally, update your Nginx configuration to enable Passenger and point to your installation:
+Finally, update your Nginx configuration to point to your installation by adding a simple virtual host for your new install.  
 
-``
-nano /etc/nginx/nginx.conf
+Note: This is an overly simplified barebones setup, and should be customized for production use.
 
-scroll down to the section `Phusion Passenger Config` and uncomment the following line:
-
-```
-include /etc/nginx/passenger.conf;
-```
-
-Next you will need to add a simple virtual host for your new install.  Type `sudo nano /etc/nginx/sites-available/default` and replace with something like:
-
+Type `sudo nano /etc/nginx/sites-available/default` and replace with something like:
 
 ```
-
     server {
 	listen       80;
         server_name  localhost;
