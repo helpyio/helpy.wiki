@@ -97,7 +97,7 @@ rvm requirements
 rvm alias create default ruby-2.4
 rvm gemset create helpy
 rvm 2.4@helpy
-gem install rails --no-ri --no-rdoc -v 4.2.10
+gem install rails --no-ri --no-rdoc -v 4.2.11
 gem install bundler
 ```
 
