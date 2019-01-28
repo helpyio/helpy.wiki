@@ -156,11 +156,11 @@ server {
     server_name yourserver.com;
 
     # Tell Nginx and Passenger where your app's 'public' directory is
-    root /home/deploy/helpy/public;
+    root /home/rails/helpy/public;
 
     # Turn on Passenger
     passenger_enabled on;
-    passenger_ruby /home/deploy/.rvm/gems/ruby-2.3.8@helpy/wrappers/ruby;
+    passenger_ruby /home/rails/.rvm/gems/ruby-2.3.8@helpy/wrappers/ruby;
 
     # Configure ENV vars to turn on remote filestore (optional)
     # REQUIRES HELPY 2.3+
