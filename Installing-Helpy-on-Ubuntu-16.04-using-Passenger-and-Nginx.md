@@ -125,7 +125,7 @@ Congrats! you should now be able to start web brick, and test your Helpy in the 
 
 `rails s -e production -b your.ip.add.ress -p 3000`
 
-**Step 7: Add a swap file and some handy utility scripts**
+**Step 7: Add a swap file and configure Nginx**
 
 Add a swap file for passenger:
 
@@ -135,19 +135,7 @@ sudo mkswap /swap
 sudo swapon /swap
 ```
 
-Run the following commands to add some handy management commands to your server:
 
-```
-# Download nginx startup script
-wget -O init-deb.sh https://www.linode.com/docs/assets/660-init-deb.sh
-
-# Move the script to the init.d directory & make executable 
-sudo mv init-deb.sh /etc/init.d/nginx 
-sudo chmod +x /etc/init.d/nginx 
-
-# Add nginx to the system startup 
-sudo /usr/sbin/update-rc.d -f nginx defaults
-```
 
 Finally, update your Nginx configuration to enable Passenger and point to your installation:
 
@@ -163,31 +151,26 @@ Next you will need to add a simple virtual host for your new install.  Type `sud
 
 
 ```
+server {
+    listen 80;
+    server_name yourserver.com;
 
-    server {
-	listen       80;
-        server_name  localhost;
+    # Tell Nginx and Passenger where your app's 'public' directory is
+    root /home/deploy/helpy/public;
 
-        #charset koi8-r;
+    # Turn on Passenger
+    passenger_enabled on;
+    passenger_ruby /home/deploy/.rvm/gems/ruby-2.3.8@helpy/wrappers/ruby;
 
-        #access_log  logs/host.access.log  main;
-
-        root /home/rails/helpy/public;
-        passenger_enabled on;
-	rails_env production;
-
-        #error_page  404              /404.html;
-
-        # redirect server error pages to the static page /50x.html
-        #
-        #error_page   500 502 503 504  /50x.html;
-	
-	location ~ ^/(assets|images|javascripts|stylesheets|system)/ {
-    	  expires max;
-    	  add_header Cache-Control public;
- 	}
-    }
-
+    # Configure ENV vars to turn on remote filestore (optional)
+    # REQUIRES HELPY 2.3+
+    #passenger_env_var REMOTE_STORAGE true
+    #passenger_env_var S3_KEY change_key
+    #passenger_env_var S3_SECRET change_secret
+    #passenger_env_var S3_REGION change_region
+    #passenger_env_var S3_ENDPOINT change_endpoint
+    #passenger_env_var S3_BUCKET_NAME change_bucket_name
+}
 ```
 
 Now start up passenger/nginx and your site should be live!
