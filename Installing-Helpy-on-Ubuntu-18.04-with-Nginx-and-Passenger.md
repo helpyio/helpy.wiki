@@ -165,6 +165,15 @@ server {
     # Turn on Passenger
     passenger_enabled on;
     passenger_ruby /home/deploy/.rvm/gems/ruby-2.4.5@helpy/wrappers/ruby;
+
+    # Configure ENV vars to turn on remote filestore (optional)
+    # REQUIRES HELPY 2.3+
+    #passenger_env_var REMOTE_STORAGE true
+    #passenger_env_var S3_KEY change_key
+    #passenger_env_var S3_SECRET change_secret
+    #passenger_env_var S3_REGION change_region
+    #passenger_env_var S3_ENDPOINT change_endpoint
+    #passenger_env_var S3_BUCKET_NAME change_bucket_name
 }
 ```
 
