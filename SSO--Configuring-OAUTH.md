@@ -28,6 +28,7 @@ http://support.yourdomain.com/
 ```
 
 **SAML Setup**
+
 Helpy also supports SAML through the omniauth-saml plugin. In order to make the integration, you will need to register some data from the IdP metadata that should be provided by the IdP Administrator. In addition, the IdP need to register the Helpy SP metadata available on the URL: <helpy_base_url>/users/auth/saml/metadata
 
 ```
