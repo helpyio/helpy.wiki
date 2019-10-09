@@ -44,7 +44,7 @@ Running a separate database node will free your app server to focus on serving r
 
 To further improve resilience, consider clustering your database with at least one slave configured as a hot standby, in case of failure of the primary node.
 
-Updating the database configuration in Helpy requires updating your datasbase.yml to look like the following:
+Updating the database configuration in Helpy requires updating your database.yml to look like the following:
 
 ```
 production:
