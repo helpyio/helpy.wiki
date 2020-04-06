@@ -26,6 +26,8 @@ docker-compose up -d
 **Updating:**
 1. cd into your Helpy directory
 
+2. Run `git pull`
+
 2. Run `docker-compose pull && docker-compose up -d`
 
 3. You're done! Enjoy the latest version of Helpy 😄 
