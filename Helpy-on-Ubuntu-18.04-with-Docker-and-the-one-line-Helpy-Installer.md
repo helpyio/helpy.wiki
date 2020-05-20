@@ -35,4 +35,6 @@ Once you have installed, to run the instance:
 cd helpy
 docker-compose up -d
 ```
+Remember to edit Caddyfile if you need automatic SSL. if you want Helpy to connect to your IMAP server, you need to add following just before last line
 
+`bundle exec rake helpy:mailman mail_interval=60&`
