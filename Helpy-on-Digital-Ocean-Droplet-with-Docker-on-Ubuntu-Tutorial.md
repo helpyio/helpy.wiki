@@ -120,4 +120,9 @@ Login as the helpy administrator for the first time using the following credenti
 * password:  12345678
 
 Follow the prompts to create a permanent administrator account using your actual email address and selected password.
+
+Remember to edit Caddyfile if you need automatic SSL. if you want Helpy to connect to your IMAP server, you need to add following just before last line
+
+`bundle exec rake helpy:mailman mail_interval=60&`
+
 ### end of Tutorial.
