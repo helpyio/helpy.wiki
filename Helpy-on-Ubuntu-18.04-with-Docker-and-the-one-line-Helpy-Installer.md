@@ -20,13 +20,13 @@ It is possible to install and launch a test image in one command.  This will run
 It will take a few minutes for the docker container comes up.
 
 ```
-bash -c "$(wget -O - https://helpy.io/assets/launch.sh)"
+bash -c "$(wget -O - https://helpy.io/scripts/launch.sh)"
 ```
 
 To update configuration, run the below command.  This will do the full installation of Helpy, but will not start the image, instead allowing you to update configuration as needed.
 
 ```
-bash -c "$(wget -O - https://helpy.io/assets/setup.sh)"
+bash -c "$(wget -O - https://helpy.io/scripts/setup.sh)"
 ```
 
 Once you have installed, to run the instance:
