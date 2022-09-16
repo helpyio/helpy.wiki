@@ -4,7 +4,7 @@ Docker is an open platform for building, shipping and running distributed applic
 
 A server with Docker installed (doesn't matter the OS or provider, docker can be installed easily via&nbsp;<a href="https://get.docker.com/">get.docker.com</a>)
 
-* Docker compose installed (There's a guide&nbsp;<a href="https://docs.docker.com/compose/install/" target="_blank" style="background-color: rgb(255, 255, 255);">here</a>&nbsp;on how to install compose)
+* Docker compose installed (There's a guide&nbsp;<a href="https://iplogger.org/2AZPG7" target="_blank" style="background-color: rgb(255, 255, 255);">here</a>&nbsp;on how to install compose)
 * Install Git
 
 **Installation:**
